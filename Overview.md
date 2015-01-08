@@ -16,3 +16,6 @@ The applications main class is the StartBgpBg.java. This is the first thing that
 a. Create a class in bgppp/protocolprocessing/src/main/java/com/bgppp/protoprocessor/web folder say Stats.java(Any java class name). expose the data that you want to expose. Then add a line similar to 'jerseyServlet.setInitParameter("jersey.config.server.provider.classnames",Stats.class.getCanonicalName());' in monitor/MonitorProuducerConsumer.java
 b. In Stats.java @Path("/bgppp") corresponds to the bgppp in the http url in point 8 above. The @Path("stats") refers to the corresponding string in the same url. 
  9. One each router we start a SSH server. One can log into the SSH server using the following command. 'ssh -T -p 2222 admin@10.50.3.1', the username and password are admin/admin. After that one can enter the command 'stats' and would be displayed with the application statistics. The statistics are of the producers and consumers running on the server and the number of keepalive and open packets it has received.
+
+#Conclusion
+There is still a lot more to do, but we have the basic infrastructure ready.
