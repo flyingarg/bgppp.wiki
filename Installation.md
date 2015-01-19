@@ -25,7 +25,8 @@ OS name: "linux", version: "3.13.0-44-generic", arch: "amd64", family: "unix"`
 
 #Running the applications
 Once the application build successfully, we can run the application in linux in the following manner.
-`cd bgppp/protocolprocessing/target`
+`cd bgppp/protocolprocessing`
+`cp config-bgp target/; cd target/`
 `sudo java -jar protocolprocessing-1.0-SNAPSHOT-jar-with-dependencies.jar`
 
 **WARNING:** The application at present runs only in linux, one can make it run in windows, but then we will have to make changes to `WrappedHash.java` on lines 37 and 67 and make sure that the network interfaces get created in windows when the application runs. Once might need to run it as admin in windows. If interested one can explore the [netsh](http://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/netsh.mspx?mfr=true) project.
